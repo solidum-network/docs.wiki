@@ -42,19 +42,19 @@ Run `start.bat`.
 
 ## Checking your account balances
 
-* **Geth**
+* **Using Geth**
 
 ```
 web3.fromWei(eth.getBalance(eth.coinbase), "ether")
 ```
 
-* **Explorer**
+* **Using the Explorer**
 
 1. Head to https://explorer.solidum.network.
 
 2. In the search bar, enter your Solidum address.
 
-* **MyCrypto**
+* **Using MyCrypto**
 
 Follow the guide at https://support.mycrypto.com/developers/run-your-own-node-with-mycrypto.
 
