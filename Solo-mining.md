@@ -8,9 +8,9 @@ For prerequisites and detailed build instructions please read the [Installation 
 geth --rpc --mine --etherbase="0x742d35Cc6634C0532925a3b844Bc454e4438f44e" console
 ```
 
-Replace `0x742d35Cc6634C0532925a3b844Bc454e4438f44e` with your Solidum address.
+* Replace `0x742d35Cc6634C0532925a3b844Bc454e4438f44e` with your Solidum address.
 
-Wait for the node to be fully in sync with the chain.
+* Wait for the node to be fully in sync with the chain.
 
 ## Mining with ethminer
 
