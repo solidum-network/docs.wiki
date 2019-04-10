@@ -14,9 +14,9 @@ Wait for the node to be fully in sync with the chain.
 
 ## Mining with ethminer
 
-Grab the latest version of Ethminer with OpenCL, CUDA and stratum support from https://github.com/hackmod/ethminer/releases.
+* Grab the latest version of Ethminer with OpenCL, CUDA and stratum support from https://github.com/hackmod/ethminer/releases.
 
-*Optional* Building from source instructions can be found at https://github.com/ethereum-mining/ethminer/blob/master/docs/BUILD.md.
+* Building from source instructions can be found at https://github.com/ethereum-mining/ethminer/blob/master/docs/BUILD.md.
 
 ```
 cd bin
