@@ -1,5 +1,7 @@
 ## Installing Solidum
-* [Installation instructions](https://github.com/solidum-network/docs/wiki/Installing-Solidum).
+
+For prerequisites and detailed build instructions please read the [Installation instructions](https://github.com/solidum-network/docs/wiki/Installing-Solidum).
+
 ## Running geth
 
 ```
