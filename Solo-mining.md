@@ -1,7 +1,6 @@
-## Solo Mining
-### Installing Solidum
+## Installing Solidum
 * [Installation instructions](https://github.com/solidum-network/docs/wiki/Installing-Solidum).
-### Running geth
+## Running geth
 
 ```
 geth --rpc --mine --etherbase="0x742d35Cc6634C0532925a3b844Bc454e4438f44e" console
@@ -11,7 +10,7 @@ Replace `0x742d35Cc6634C0532925a3b844Bc454e4438f44e` with your Solidum address.
 
 Wait for the node to be fully in sync with the chain.
 
-### Mining with ethminer
+## Mining with ethminer
 
 Grab the latest version of Ethminer with OpenCL, CUDA and stratum support from https://github.com/hackmod/ethminer/releases.
 
@@ -39,21 +38,21 @@ echo restart miner...
 
 Run `start.bat`.
 
-### Checking your account balances
+## Checking your account balances
 
-**Geth**
+* **Geth**
 
 ```
 web3.fromWei(eth.getBalance(eth.coinbase), "ether")
 ```
 
-**Explorer**
+* **Explorer**
 
 1. Head to https://explorer.solidum.network.
 
 2. In the search bar, enter your Solidum address.
 
-**MyCrypto**
+* **MyCrypto**
 
 Follow the guide at https://support.mycrypto.com/developers/run-your-own-node-with-mycrypto.
 
