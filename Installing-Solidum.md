@@ -1,6 +1,6 @@
 ## Binaries
 
-### Download stable binaries
+### Download stable binaries (Linux, Windows, Mac OS X)
 
 All versions of Geth are built and available for download at https://github.com/solidum-network/go-solidum/releases.
 
