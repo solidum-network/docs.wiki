@@ -4,6 +4,7 @@
 
 **Mining**
 - [[Solo mining]]
+- [[Pool mining]]
 
 **Geth**
 - [[CLI Options]]
